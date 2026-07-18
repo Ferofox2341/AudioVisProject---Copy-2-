@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.VC.db
+
+# Unreal
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Rider
+.idea/
+
+# Build
+Build/*
+
+# Ignore logs
+*.log
